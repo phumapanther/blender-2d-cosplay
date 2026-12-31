@@ -1,0 +1,41 @@
+# cache / build
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+build/
+out/
+.cache/
+.pytest_cache/
+.mypy_cache/
+*.log
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ไฟล์โปรเจกต์ DCC และงานศิลป์ (เป็นผลลัพธ์ของสคริปต์ในนี้ — ดู README)
+*.blend
+*.blend1
+*.blend2
+*.kra
+*.kra~
+*.psd
+*.psb
+*.exr
+
+# เลเยอร์ เท็กซ์เจอร์ เฟรม และวิดีโอที่สคริปต์ generate ขึ้นมา
+krita_layers/
+layers_2d/
+preview_frames/
+textures/
+qa/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.mov
+*.webm
